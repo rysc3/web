@@ -8,11 +8,11 @@ module ScHelper
   # ── SC26 ────────────────────────────────────────────────────
 
   SC26_TIMELINE = [
-    { date: "May 15",     labels: ["Application Deadline"], active: true },
+    { date: "May 15",     labels: ["Application Deadline"] },
     { date: "Jun 19",     labels: ["SC26 Teams Announced", "Cluster stand-up at UNM"] },
     { date: "Nov 6",      labels: ["Ship Cluster to Chicago"] },
     { date: "Nov 14",     labels: ["Cluster Setup in Chicago"] },
-    { date: "Nov 16–18",  labels: ["Competition"] }
+    { date: "Nov 16–18",  labels: ["Competition"], active: true }
   ].freeze
 
   SC26_PEOPLE = [

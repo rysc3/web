@@ -58,14 +58,6 @@
         .intro__fact
           %dt Education
           %dd B.S. Computer Science &amp; Math, UNM
-        .intro__fact
-          %dt Other
-          %dd
-            %ul.intro__list
-              %li
-                %a.link{href: "/sc26"} SC26 Student Cluster Competition
-              %li
-                %a.link{href: "https://hoti.org/2026/committees.html", target: "_blank", rel: "noopener"} Hot Interconnects 2026
 
       .social
         - social_items.each do |s|
@@ -154,7 +146,7 @@
               - extras.each do |x|
                 .tl-media{data: {frames: true, plate: "#{e[:org]} — #{x[:title]}", meta: x[:dates]}, "data-frame-key" => "tl-#{i}"}
                   - x[:media].each do |shot|
-                    %a.tl-shot{href: asset_path(shot[:file]), data: {frame: true}, "data-frame-id" => File.basename(shot[:file], ".*")}
+                    %a.tl-shot{href: asset_path(shot[:file]), data: {frame: true, caption_html: shot[:caption]}, "data-frame-id" => File.basename(shot[:file], ".*")}
                       = responsive_image_tag shot[:file], alt: shot[:alt], class: "tl-shot__img", sizes: "140px"
 
 

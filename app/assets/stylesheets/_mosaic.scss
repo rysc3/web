@@ -404,6 +404,10 @@
   border-top: 1px solid var(--line-loud);
 }
 
+.viewer__cap p { margin: 0; }
+.viewer__cap p + p { margin-top: 0.4em; }
+.viewer__cap a { color: var(--fg); border-bottom: 1px solid var(--line-loud); }
+
 // ── Walk ────────────────────────────────────────────────────
 
 .viewer__nav {

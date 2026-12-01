@@ -24,16 +24,17 @@ module ContentHelper
     { year: 2026, entries: [
       { track: "professional", title: "Sr. Software Engineer", org: "Nvidia", dates: "July 2026 — Present", start: "2026-07", end: nil, logo: "nvidia_logo.png", alt: "Nvidia",
         # `desc` takes either a single string or a list of paragraphs.
-        desc: [
-          "New cluster builds &amp; performance optimization for next-generation hyperscale deployments.",
-          '<a href="https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/" target="_blank" rel="noopener">NVIDIA Vera Rubin platform</a>.'
-        ],
+        desc: "New cluster builds &amp; performance optimization for next-generation hyperscale deployments.",
         media: [
-          { file: "nvidia-1.png", alt: "Nvidia Vera Rubin Platform"}
+          # `caption` is the HTML shown at the foot of the full-screen viewer.
+          { file: "nvidia-mlperf.jpg", alt: "NVIDIA Vera Rubin NVL72 MLPerf Training v6.1",
+            caption: '<p><strong>Hecate cluster delivered fastest-to-train on 6/7 benchmarks</strong></p><p>In MLPerf Training v6.1 (11/2026) Hecate (Vera Rubin NVL72) was submitted across 7 benchmarks, reaching the top ranking on 6 of the submissions ranking from 1 to 1,024 accelerator benchmarks.</p><p>Benchmarks revealed VR achieving scaling efficiency of 97% and up to 2x per-GPU gains over GB300. <a href="https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1/" target="_blank" rel="noopener">NVIDIA technical blog.</a></p>' },
+          { file: "nvidia-vera-rubin.jpg", alt: "Nvidia Vera Rubin Platform",
+            caption: '<p><a href="https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/" target="_blank" rel="noopener">NVIDIA Vera Rubin platform</a></p>' }
         ] },
-      { track: "extracurricular", title: "Team Coach", org: "SC26 Student Cluster Competition", dates: "April 2026 — Present", start: "2026-04", end: nil,
+      { track: "extracurricular", title: "Team Coach", org: "SC26 Student Cluster Competition", dates: "April 2026 — November 2026", start: "2026-04", end: "2026-11",
         desc: '<a href="/sc26">SC26 Team Site.</a>' },
-      { track: "extracurricular", title: "Online Conference Chair", org: "Hot Interconnects 2026", dates: "January 2026 — Present", start: "2026-01", end: nil,
+      { track: "extracurricular", title: "Online Conference Chair", org: "Hot Interconnects 2026", dates: "January 2026 — August 2026", start: "2026-01", end: "2026-08",
         desc: '<a href="https://hoti.org/2026/committees.html" target="_blank" rel="noopener">HotI 2026 Committees.</a>' }
     ] },
     { year: 2025, entries: [
