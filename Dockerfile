@@ -1,16 +1,10 @@
 FROM ruby:3.2.0
 
-# libsqlite3-dev so the sqlite3 gem builds against a system SQLite rather
-# than relying on whatever the base image happens to ship.
-#
 # No Node and no Yarn: webpacker is commented out of the Gemfile, there is no
 # execjs/uglifier/terser, nothing calls javascript_pack_tag, and no asset
 # reads from node_modules. The JavaScript on this site is one plain Sprockets
 # file. Installing a Node toolchain only added build time and a deprecated
 # apt-key step that will eventually stop working.
-RUN apt-get update -qq && \
-    apt-get install -y --no-install-recommends libsqlite3-dev && \
-    rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
 
