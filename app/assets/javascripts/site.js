@@ -1077,7 +1077,11 @@
         img.setAttribute("alt", alt);
       }
 
-      capEl.textContent = alt;
+      // A frame can carry richer copy (title, body, link) in data-caption-html.
+      // It is written by the site itself, never by a visitor.
+      var richCap = frame.getAttribute("data-caption-html");
+      if (richCap) capEl.innerHTML = richCap;
+      else capEl.textContent = alt;
       countEl.textContent = (index + 1) + " / " + group.length;
 
       var token = tokenOf(sheetOf, frame);
