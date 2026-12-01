@@ -1,8 +1,5 @@
 FROM ruby:3.2.0
 
-# libsqlite3-dev already ships in the full ruby image, so there is no apt step:
-# bullseye-security was removed from deb.debian.org and apt-get install 404s.
-#
 # No Node and no Yarn: webpacker is commented out of the Gemfile, there is no
 # execjs/uglifier/terser, nothing calls javascript_pack_tag, and no asset
 # reads from node_modules. The JavaScript on this site is one plain Sprockets
