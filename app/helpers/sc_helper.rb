@@ -18,8 +18,8 @@ module ScHelper
   SC26_PEOPLE = [
     { title: "Team Manager", members: [
       { name: "Beckett Dunlavy", role: "Team Manager", photo: "SC26-beckett-dunlavy-headshot.jpeg", alt: "Beckett Dunlavy",
-        url: "https://www.linkedin.com/in/beckettd/",
-        bio: "Senior - Computer Science, incoming Software Engineer Intern at Tesla (ML & HPC Infra). Competed in indy-SC25 last year." }
+        url: "https://beckettdunlavy.com",
+        bio: "Senior - Computer Science, Software Engineer at Tesla (HPC & SI Infra). Competed in indy-SC25 last year." }
     ] },
     { title: "Team", members: [
       { name: "Kiana Tarter", role: "Team Member", photo: "SC26-kianara-tarter.JPG", alt: "Kiana Tarter",
